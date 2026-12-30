@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="css/unit converter.css">
+  </head> 
+
+  <body>
+
+    <div class="container">
+      
+      <div class="header"></div>
+      <h1 id="h1">Unit Converter</h1> 
+      <section>
+        <input type="number" id="value-input" placeholder="Enter number">
+        <select id="unit-select">
+          <option value="miles">Miles to Kilometer</option>
+          <option value="kilometers">Kilometer to Miles</option>
+        </select> 
+
+        <button class="btn-convert" onclick="convert()">Convert</button>
+      </section>
+
+      <p id="result">Result: 0</p>
+    </div>
+
+  </body>
+  <script src="script/unit converter.js"></script>
+</html>
